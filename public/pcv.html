@@ -1,1 +1,33 @@
-PLACEHOLDER_FULL_CONTENT
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<title>Loading PCV Dashboard…</title>
+<style>body{font-family:system-ui;background:#0f172a;color:#e2e8f0;display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0}
+.box{text-align:center} .spin{width:40px;height:40px;border:3px solid #334155;border-top-color:#38bdf8;border-radius:50%;animation:s 0.8s linear infinite;margin:0 auto 16px}
+@keyframes s{to{transform:rotate(360deg)}}</style>
+</head>
+<body>
+<div class="box"><div class="spin"></div><div id="msg">Loading PCV.1–PCV.4 dashboard…</div></div>
+<script>
+(async function(){
+  const n = 5;
+  const parts = [];
+  try {
+    for (let i = 0; i < n; i++) {
+      const r = await fetch('pcv-parts/' + i + '.txt');
+      if (!r.ok) throw new Error('Missing part ' + i);
+      parts.push(await r.text());
+      document.getElementById('msg').textContent = 'Loading… ' + (i+1) + '/' + n;
+    }
+    const html = parts.join('');
+    document.open();
+    document.write(html);
+    document.close();
+  } catch (e) {
+    document.getElementById('msg').textContent = 'Error: ' + e.message;
+  }
+})();
+</script>
+</body>
+</html>
