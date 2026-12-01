@@ -1,4 +1,17 @@
-order[(idx + 1) % order.length]);
+CV.4 - Intervention Value";
+    title.textContent = "PCV.4 - INTERVENTION VALUE";
+    sub.textContent = "What Should We Do - The Value of Acting Now";
+    hdrTime.textContent = "As at: 08:30";
+    banner.textContent = "PCV.4 quantifies the value of taking action by comparing the cost of intervention against the expected cost of doing nothing.";
+    ftr.textContent = "PCV.4 converts insight into decision by quantifying the value of action. Use NIV and confidence to prioritise and commit resources.";
+    canvas.innerHTML = viewPcv4();
+  }
+}
+
+function stepPcv() {
+  var order = ["PCV1", "PCV2", "PCV3", "PCV4"];
+  var idx = order.indexOf(appState.pcv);
+  openPcv(order[(idx + 1) % order.length]);
 }
 
 openPcv("PCV4");
