@@ -17,18 +17,21 @@ body{margin:0;font-family:system-ui,sans-serif;background:#0f172a;color:#e2e8f0;
   const msg=document.getElementById('msg');
   try{
     if(!window.DecompressionStream) throw new Error('Use Chrome, Edge, or Firefox');
-    const n=4; let b64='';
+    const n=4; let hex='';
     for(let i=0;i<n;i++){
       msg.textContent='Fetching pack '+(i+1)+'/'+n+'…';
-      const r=await fetch('pcv-b64/'+i+'.txt');
+      const r=await fetch('pcv-hex/'+i+'.txt');
       if(!r.ok) throw new Error('Missing part '+i+' ('+r.status+')');
-      b64+=(await r.text()).trim();
+      hex+=(await r.text()).trim();
     }
     msg.textContent='Decoding…';
+    const bytes=new Uint8Array(hex.length/2);
+    for(let i=0;i<bytes.length;i++) bytes[i]=parseInt(hex.substr(i*2,2),16);
+    const b64=new TextDecoder().decode(bytes);
     const bin=atob(b64);
-    const bytes=new Uint8Array(bin.length);
-    for(let i=0;i<bin.length;i++) bytes[i]=bin.charCodeAt(i);
-    const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+    const gz=new Uint8Array(bin.length);
+    for(let i=0;i<bin.length;i++) gz[i]=bin.charCodeAt(i);
+    const stream=new Blob([gz]).stream().pipeThrough(new DecompressionStream('gzip'));
     const html=await new Response(stream).text();
     document.open(); document.write(html); document.close();
   }catch(e){
