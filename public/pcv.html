@@ -1,25 +1,20 @@
 <!DOCTYPE html>
-<html lang="en"><head>
-<meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>IGPC PCV</title>
-</head><body>
-<p style="font-family:sans-serif;padding:20px;color:#334155">Loading exact PCV dashboard…</p>
+<html lang="en"><head><meta charset="UTF-8"/><title>IGPC PCV</title></head>
+<body><p style="font-family:sans-serif;padding:20px">Loading exact PCV dashboard…</p>
 <script>
 (async function(){
   try {
-    const r = await fetch('/pcv.gz.b64');
-    const b64 = (await r.text()).trim();
-    const bin = atob(b64);
-    const bytes = new Uint8Array(bin.length);
-    for (let i=0;i<bin.length;i++) bytes[i]=bin.charCodeAt(i);
-    const ds = new DecompressionStream('gzip');
-    const stream = new Blob([bytes]).stream().pipeThrough(ds);
-    const html = await new Response(stream).text();
+    const n = 8;
+    let html = '';
+    for (let i=1;i<=n;i++){
+      const r = await fetch('/pcv-parts/part'+i+'.txt');
+      if(!r.ok) throw new Error('part '+i+' '+r.status);
+      html += await r.text();
+    }
     document.open(); document.write(html); document.close();
   } catch(e) {
-    document.body.innerHTML = '<p style="font-family:sans-serif;padding:20px;color:#b91c1c">Failed to load PCV: '+e+'</p><p><a href="/analytics.html">Back to Analytics</a></p>';
+    document.body.innerHTML = '<p style="font-family:sans-serif;padding:20px;color:#b91c1c">Failed to load PCV: '+e+
+      '</p><p><a href="/analytics.html">Back to Analytics</a></p>';
   }
 })();
-</script>
-</body></html>
+</script></body></html>
