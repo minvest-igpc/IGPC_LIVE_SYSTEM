@@ -4,10 +4,10 @@
 <script>
 (async function(){
   try {
-    const n = 8;
+    const n = 31;
     let html = '';
     for (let i=1;i<=n;i++){
-      const r = await fetch('/pcv-parts/part'+i+'.txt');
+      const r = await fetch('/pcv-parts/p'+i+'.txt');
       if(!r.ok) throw new Error('part '+i+' '+r.status);
       html += await r.text();
     }
