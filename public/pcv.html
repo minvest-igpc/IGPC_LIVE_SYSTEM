@@ -1,20 +1,40 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"/><title>IGPC PCV</title></head>
-<body><p style="font-family:sans-serif;padding:20px">Loading exact PCV dashboard…</p>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>IGPC PCV</title>
+</head>
+<body>
+<p style="font-family:Segoe UI,Arial,sans-serif;padding:20px;color:#334155">Loading exact PCV.1–PCV.4 dashboard…</p>
 <script>
-(async function(){
+(async function () {
   try {
-    const n = 31;
-    let html = '';
-    for (let i=1;i<=n;i++){
-      const r = await fetch('/pcv-parts/p'+i+'.txt');
-      if(!r.ok) throw new Error('part '+i+' '+r.status);
-      html += await r.text();
-    }
-    document.open(); document.write(html); document.close();
-  } catch(e) {
-    document.body.innerHTML = '<p style="font-family:sans-serif;padding:20px;color:#b91c1c">Failed to load PCV: '+e+
-      '</p><p><a href="/analytics.html">Back to Analytics</a></p>';
+    var url = 'https://cdn.jsdelivr.net/gh/minvest-igpc/IGPC_LIVE_SYSTEM@247c3ee1bb3d734d5d027a31ece954d39e6b74d3/public/pcv.html';
+    var r = await fetch(url);
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    var html = await r.text();
+    document.open();
+    document.write(html);
+    document.close();
+    // After load, honour #PCV1-#PCV4 if present
+    setTimeout(function () {
+      try {
+        var h = (location.hash || '').replace('#', '').toUpperCase();
+        if ((h === 'PCV1' || h === 'PCV2' || h === 'PCV3' || h === 'PCV4') && typeof openPcv === 'function') {
+          openPcv(h);
+        }
+      } catch (e) {}
+    }, 50);
+  } catch (e) {
+    document.body.innerHTML =
+      '<div style="font-family:Segoe UI,Arial,sans-serif;padding:24px;color:#0f172a">' +
+      '<h1 style="font-size:18px">Could not load PCV dashboard</h1>' +
+      '<p style="color:#b91c1c">' + e + '</p>' +
+      '<p><a href="/analytics.html">← Back to Analytics</a> · <a href="/">Main Dashboard</a></p>' +
+      '</div>';
   }
 })();
-</script></body></html>
+</script>
+</body>
+</html>
