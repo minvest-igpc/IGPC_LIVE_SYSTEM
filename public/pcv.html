@@ -130,3 +130,910 @@
       padding: 3px 6px;
     }
     .dual-label {
+            font-size: 9.5px;
+      font-weight: 800;
+      color: #334155;
+      text-transform: uppercase;
+      padding-left: 2px;
+    }
+    .dual-btn {
+      background: #ffffff;
+      color: #0f172a;
+      border: 1px solid #94a3b8;
+      border-radius: 4px;
+      padding: 3px 8px;
+      font-size: 10px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .dual-btn.active {
+      background: #1d4ed8;
+      color: #ffffff;
+      border-color: #1d4ed8;
+    }
+    .pcv-tabs {
+      background: #f8fafc;
+      border-bottom: 1px solid #cbd5e1;
+      padding: 7px 16px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+    .pcv-tab {
+      background: #ffffff;
+      color: #0f172a;
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 7px 10px;
+      font-size: 10.5px;
+      font-weight: 800;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+    .pcv-tab.active {
+      background: #0a2347;
+      color: #ffffff;
+      border-color: #0a2347;
+    }
+
+    /* Cards & Grids */
+    .canvas { padding: 10px 16px 14px; display: flex; flex-direction: column; gap: 9px; }
+    .panel {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 9px 11px;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    .panel-title {
+      font-size: 10.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: #0f172a;
+      margin-bottom: 7px;
+      letter-spacing: 0.2px;
+    }
+
+    .row-7 { display: grid; grid-template-columns: repeat(7, minmax(95px, 1fr)); gap: 7px; }
+    .row-6 { display: grid; grid-template-columns: repeat(6, minmax(105px, 1fr)); gap: 8px; }
+    .row-5 { display: grid; grid-template-columns: repeat(5, minmax(120px, 1fr)); gap: 8px; }
+    .row-4 { display: grid; grid-template-columns: repeat(4, minmax(130px, 1fr)); gap: 8px; }
+
+    .kpi-box {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 8px 8px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .kpi-hdr { font-size: 9.5px; font-weight: 800; color: #1e293b; text-transform: uppercase; }
+    .kpi-sub { font-size: 8.5px; color: #64748b; }
+    .kpi-val { font-size: 18px; font-weight: 900; margin: 3px 0; }
+    .kpi-note { font-size: 9px; color: #475569; }
+
+    .cols-4 { display: grid; grid-template-columns: repeat(4, minmax(150px, 1fr)); gap: 9px; }
+    .cols-3 { display: grid; grid-template-columns: repeat(3, minmax(180px, 1fr)); gap: 9px; }
+    .cols-2 { display: grid; grid-template-columns: repeat(2, minmax(220px, 1fr)); gap: 9px; }
+
+    .t-red { color: #dc2626; }
+    .t-green { color: #16a34a; }
+    .t-blue { color: #1d4ed8; }
+    .t-amber { color: #d97706; }
+
+    table { width: 100%; border-collapse: collapse; font-size: 10px; }
+    th, td { padding: 4px 5px; border-bottom: 1px solid #e2e8f0; text-align: left; }
+    th { background: #f8fafc; color: #334155; font-weight: 700; font-size: 9.5px; }
+    .r-align { text-align: right; }
+
+    .badge {
+      display: inline-block;
+      padding: 1px 6px;
+      border-radius: 999px;
+      font-size: 8.5px;
+      font-weight: 700;
+    }
+    .b-hi { background: #fee2e2; color: #b91c1c; }
+    .b-md { background: #fef3c7; color: #b45309; }
+    .b-lo { background: #dcfce7; color: #15803d; }
+    .dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; }
+    .dot-r { background: #dc2626; }
+    .dot-a { background: #eab308; }
+    .dot-g { background: #16a34a; }
+
+    .sc-best { background: #15803d; color: #fff; border-radius: 5px; padding: 7px; text-align: center; font-weight: 800; }
+    .sc-base { background: #1d4ed8; color: #fff; border-radius: 5px; padding: 7px; text-align: center; font-weight: 800; }
+    .sc-worst { background: #ea580c; color: #fff; border-radius: 5px; padding: 7px; text-align: center; font-weight: 800; }
+    .sc-stress { background: #7e22ce; color: #fff; border-radius: 5px; padding: 7px; text-align: center; font-weight: 800; }
+
+    .btn-ghost {
+      background: #ffffff;
+      color: #0f172a;
+      border: 1px solid #94a3b8;
+      border-radius: 4px;
+      padding: 4px 8px;
+      font-size: 10px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn-next {
+      background: #2563eb;
+      color: #ffffff;
+      border: none;
+      border-radius: 4px;
+      padding: 5px 11px;
+      font-size: 10.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .footbar {
+      background: #081c3c;
+      color: #e2e8f0;
+      padding: 7px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 10px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 1150px) {
+      .shell { flex-direction: column; }
+      .sidebar { width: 100%; }
+      .row-7, .row-6, .row-5, .row-4, .cols-4, .cols-3, .cols-2, .pcv-tabs {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <div>
+      <div class="brand-box">
+        <div class="brand-word"><span class="brand-slash">/</span>IGPC</div>
+        <div class="brand-sub">Integrated Geotechnical Projects Control</div>
+      </div>
+      <nav class="side-nav" id="sideNav">
+        <button type="button" class="side-btn" onclick="pickSide(this)">Project Overview</button>
+        <button type="button" class="side-btn" onclick="pickSide(this)">Data Library</button>
+        <button type="button" class="side-btn active" onclick="pickSide(this)">Analytics</button>
+        <button type="button" class="side-btn" onclick="pickSide(this)">Diagnostics</button>
+        <button type="button" class="side-btn" onclick="pickSide(this)">Interventions</button>
+        <button type="button" class="side-btn" onclick="pickSide(this)">Evidence</button>
+        <button type="button" class="side-btn" onclick="pickSide(this)">Learning</button>
+        <button type="button" class="side-btn" onclick="pickSide(this)">Reports</button>
+        <button type="button" class="side-btn" onclick="pickSide(this)">Settings</button>
+      </nav>
+    </div>
+    <div class="side-foot">
+      <div class="help-card"><strong>Need Help?</strong><br />IGPC Support</div>
+      <div>IGPC | Smarter Projects. Stronger Value.</div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <div>
+        <div id="hdrCrumb" class="crumb">Analytics &gt; W1 - Analytics Chain &gt; PCV.4 - Intervention Value</div>
+        <div id="hdrTitle" class="page-title">PCV.4 - INTERVENTION VALUE</div>
+        <div id="hdrSub" class="page-sub">What Should We Do - The Value of Acting Now</div>
+      </div>
+      <div class="topbar-meta">
+        <div class="meta-block">
+          <div><strong>Project ID: EXPL-001</strong></div>
+                    <div>Project: Exploration Drilling</div>
+          <div>Depth: 1,200 m &nbsp;&nbsp; Commodity: PGM</div>
+        </div>
+        <div class="live-block">
+          <div class="live-flag">Live Data</div>
+          <div>24 Aug 2026</div>
+          <div id="hdrTime">As at: 08:30</div>
+        </div>
+      </div>
+    </header>
+
+    <div class="subbar">
+      <div id="subBanner" class="banner">PCV.4 quantifies the value of taking action by comparing the cost of intervention against the expected cost of doing nothing.</div>
+      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+        <div id="dualToggle" class="dual-toggle">
+          <span class="dual-label">View:</span>
+          <button type="button" id="dv_1" class="dual-btn active" onclick="pickDual(1)">View 1</button>
+          <button type="button" id="dv_2" class="dual-btn" onclick="pickDual(2)">View 2</button>
+        </div>
+        <button type="button" class="btn-ghost" onclick="openPcv('PCV1')">PCV.1 Current</button>
+        <button type="button" class="btn-ghost" onclick="openPcv('PCV2')">PCV.2 Forecast</button>
+        <button type="button" class="btn-ghost" onclick="openPcv('PCV3')">PCV.3 Projection</button>
+        <button type="button" class="btn-ghost" onclick="openPcv('PCV4')">PCV.4 Intervention Value</button>
+      </div>
+    </div>
+
+    <div class="pcv-tabs">
+      <button type="button" id="tab_PCV1" class="pcv-tab" onclick="openPcv('PCV1')">PCV.1 CURRENT</button>
+      <button type="button" id="tab_PCV2" class="pcv-tab" onclick="openPcv('PCV2')">PCV.2 FORECAST</button>
+      <button type="button" id="tab_PCV3" class="pcv-tab" onclick="openPcv('PCV3')">PCV.3 PROJECTION</button>
+      <button type="button" id="tab_PCV4" class="pcv-tab active" onclick="openPcv('PCV4')">PCV.4 INTERVENTION VALUE</button>
+    </div>
+
+    <main id="canvas" class="canvas"></main>
+
+    <footer class="footbar">
+      <div id="ftrNote">PCV.4 converts insight into decision by quantifying the value of action. Use NIV and confidence to prioritise and commit resources.</div>
+      <div style="display:flex;gap:6px;align-items:center;">
+        <button type="button" class="btn-ghost" onclick="openPcv('PCV1')">PCV.1</button>
+        <button type="button" class="btn-ghost" onclick="openPcv('PCV2')">PCV.2</button>
+        <button type="button" class="btn-ghost" onclick="openPcv('PCV3')">PCV.3</button>
+        <button type="button" class="btn-next" onclick="stepPcv()">Next PCV &rarr;</button>
+      </div>
+    </footer>
+  </div>
+</div>
+
+<script>
+var appState = {
+  pcv: "PCV4",
+  dual: { PCV1: 1, PCV2: 1 }
+};
+
+function pickSide(btn) {
+  var all = document.querySelectorAll("#sideNav .side-btn");
+  for (var i = 0; i < all.length; i++) all[i].classList.remove("active");
+  btn.classList.add("active");
+}
+
+function pickDual(n) {
+  if (appState.pcv === "PCV1" || appState.pcv === "PCV2") {
+    appState.dual[appState.pcv] = n;
+    syncDual();
+    openPcv(appState.pcv);
+  }
+}
+
+function syncDual() {
+  var wrap = document.getElementById("dualToggle");
+  var b1 = document.getElementById("dv_1");
+  var b2 = document.getElementById("dv_2");
+  if (appState.pcv === "PCV1" || appState.pcv === "PCV2") {
+    wrap.style.display = "inline-flex";
+    var cur = appState.dual[appState.pcv];
+    b1.className = (cur === 1) ? "dual-btn active" : "dual-btn";
+    b2.className = (cur === 2) ? "dual-btn active" : "dual-btn";
+  } else {
+    wrap.style.display = "none";
+  }
+}
+function drawArc(label, caption, strokeHex) {
+  return '<svg viewBox="0 0 180 96" style="width:100%;max-width:185px;height:auto;display:block;margin:0 auto;">' +
+    '<path d="M 20 82 A 70 70 0 0 1 160 82" fill="none" stroke="#e2e8f0" stroke-width="14" stroke-linecap="round"/>' +
+    '<path d="M 20 82 A 70 70 0 0 1 138 30" fill="none" stroke="' + strokeHex + '" stroke-width="14" stroke-linecap="round"/>' +
+    '<text x="90" y="64" text-anchor="middle" font-size="22" font-weight="900" fill="#0f172a">' + label + '</text>' +
+    '<text x="90" y="81" text-anchor="middle" font-size="10" font-weight="700" fill="#475569">' + caption + '</text>' +
+    '</svg>';
+}
+
+function drawRing(pct, caption, strokeHex) {
+  return '<svg viewBox="0 0 140 140" style="width:118px;height:118px;display:block;margin:0 auto;">' +
+    '<circle cx="70" cy="70" r="52" fill="none" stroke="#e2e8f0" stroke-width="14"/>' +
+    '<circle cx="70" cy="70" r="52" fill="none" stroke="' + strokeHex + '" stroke-width="14" stroke-dasharray="262 327" stroke-dashoffset="82" stroke-linecap="round"/>' +
+    '<text x="70" y="67" text-anchor="middle" font-size="22" font-weight="900" fill="#0f172a">' + pct + '</text>' +
+    '<text x="70" y="83" text-anchor="middle" font-size="9" font-weight="700" fill="#475569">' + caption + '</text>' +
+    '</svg>';
+}
+
+function viewPcv1A() {
+  var kpis = [
+    ["PLANNED ADVANCE", "(m/day)", "83.3", "Baseline Plan", "t-blue"],
+    ["ACTUAL ADVANCE", "(m/day)", "68.0", "Current Performance", "t-red"],
+    ["SCHEDULE VARIANCE", "(days)", "-5.1", "Behind Plan", "t-red"],
+    ["COST TO DATE", "(R'000)", "7,800", "Actual Spend", "t-blue"],
+    ["BUDGET TO DATE", "(R'000)", "7,200", "Planned Spend", "t-blue"],
+    ["COST VARIANCE", "(R'000)", "+600", "Overspend", "t-red"]
+  ].map(function (item) {
+    return '<div class="kpi-box"><div><div class="kpi-hdr">' + item[0] + '</div><div class="kpi-sub">' + item[1] + '</div></div>' +
+      '<div class="kpi-val ' + item[4] + '">' + item[2] + '</div><div class="kpi-note">' + item[3] + '</div></div>';
+  }).join("");
+
+  var rows = [
+    ["Advance (m/day)", "83.3", "68.0", "-15.3"],
+    ["Metres Drilled (m)", "4,166", "3,400", "-766"],
+    ["Schedule (days)", "50", "55.1", "+5.1"],
+    ["Cost (R'000)", "7,200", "7,800", "+600"],
+    ["Samples (No.)", "520", "430", "-90"],
+    ["Lab Turnaround (days)", "7", "9.5", "+2.5"]
+  ].map(function (r) {
+    return '<tr><td>' + r[0] + '</td><td class="r-align">' + r[1] + '</td><td class="r-align">' + r[2] + '</td><td class="r-align t-red"><strong>' + r[3] + '</strong></td></tr>';
+  }).join("");
+
+  var risks = [
+    ["Drilling Rate Below Plan", "High", "High", "b-hi"],
+    ["Frequent Equipment Downtime", "High", "Medium", "b-hi"],
+    ["Geological Complexity", "Medium", "High", "b-hi"],
+    ["Lab Turnaround Delays", "Medium", "Medium", "b-md"],
+    ["Ground Conditions Variability", "Medium", "Medium", "b-md"]
+  ].map(function (r) {
+    return '<tr><td>' + r[0] + '</td><td>' + r[1] + '</td><td>' + r[2] + '</td><td><span class="badge ' + r[3] + '">' + r[1] + '</span></td></tr>';
+  }).join("");
+
+  var trend = '<svg viewBox="0 0 320 120" style="width:100%;height:115px;display:block;">' +
+    '<line x1="28" y1="15" x2="305" y2="15" stroke="#e2e8f0" stroke-width="1"/>' +
+    '<line x1="28" y1="50" x2="305" y2="50" stroke="#e2e8f0" stroke-width="1"/>' +
+    '<line x1="28" y1="85" x2="305" y2="85" stroke="#e2e8f0" stroke-width="1"/>' +
+        '<text x="4" y="18" font-size="8" fill="#64748b">100</text>' +
+    '<text x="8" y="53" font-size="8" fill="#64748b">60</text>' +
+    '<text x="8" y="88" font-size="8" fill="#64748b">20</text>' +
+    '<polyline fill="none" stroke="#1d4ed8" stroke-width="2.2" points="35,28 80,28 125,28 170,28 215,28 260,28 300,28"/>' +
+    '<polyline fill="none" stroke="#dc2626" stroke-width="2.2" points="35,44 80,52 125,51 170,58 215,55 260,56 300,54"/>' +
+    '<text x="35" y="108" font-size="8" fill="#475569">18 Aug</text>' +
+    '<text x="120" y="108" font-size="8" fill="#475569">20 Aug</text>' +
+    '<text x="205" y="108" font-size="8" fill="#475569">22 Aug</text>' +
+    '<text x="278" y="108" font-size="8" fill="#475569">24 Aug</text>' +
+    '</svg>';
+
+  return '<div class="row-6">' + kpis + '</div>' +
+    '<div class="cols-3">' +
+      '<div class="panel"><div class="panel-title">Performance at a Glance</div>' +
+        '<table><thead><tr><th>Metric</th><th class="r-align">Planned</th><th class="r-align">Actual</th><th class="r-align">Variance</th></tr></thead><tbody>' + rows + '</tbody></table>' +
+        '<div style="margin-top:6px;font-size:9px;color:#475569;"><span class="t-blue"><strong>&#9632; On Plan / Positive</strong></span> &nbsp; <span class="t-red"><strong>&#9632; Off Plan / Negative</strong></span></div></div>' +
+      '<div class="panel"><div class="panel-title">Progress Snapshot</div>' +
+        drawArc("62%", "Progress to Date", "#2563eb") +
+        '<div style="margin-top:6px;font-size:9.5px;line-height:1.5;">' +
+        '<div>Planned Progress: <strong>70%</strong></div>' +
+        '<div>Actual Progress: <strong>62%</strong></div>' +
+        '<div>Behind Plan: <strong class="t-red">8%</strong></div></div></div>' +
+      '<div class="panel"><div class="panel-title">Key Current Risks</div>' +
+        '<table><thead><tr><th>Risk / Issue</th><th>Impact</th><th>Likelihood</th><th>Risk Level</th></tr></thead><tbody>' + risks + '</tbody></table></div>' +
+    '</div>' +
+    '<div class="cols-3">' +
+      '<div class="panel"><div class="panel-title">Current Position Summary</div>' +
+        '<div style="font-size:10px;line-height:1.55;">' +
+        '<div>&#9679; We are <strong>5.1 days</strong> behind schedule.</div>' +
+        '<div>&#9679; We are overspent by <strong>R600k (8.3%)</strong>.</div>' +
+        '<div>&#9679; Drilling productivity is <strong>18.4%</strong> below plan.</div>' +
+        '<div>&#9679; Lab turnaround is <strong>2.5 days</strong> slower than target.</div>' +
+        '<div style="margin-top:6px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:4px;padding:5px;font-size:9px;color:#334155;">These are the facts as at now, before any intervention.</div></div></div>' +
+      '<div class="panel"><div class="panel-title">Drilling Performance Trend</div>' +
+        '<div style="font-size:9px;color:#475569;margin-bottom:4px;"><span class="t-blue"><strong>&#8212; Planned (m/day)</strong></span> &nbsp; <span class="t-red"><strong>&#8212; Actual (m/day)</strong></span></div>' +
+        trend + '</div>' +
+      '<div class="panel"><div class="panel-title">Current Data Quality</div>' +
+        '<div style="display:flex;align-items:center;gap:10px;">' +
+        drawRing("92%", "Data Quality Index", "#16a34a") +
+        '<div style="flex:1;font-size:9.5px;line-height:1.6;">' +
+        '<div>Sources Connected: <strong>18 / 20</strong></div>' +
+        '<div>Data Timeliness: <strong class="t-green">Good</strong></div>' +
+            '<div>Data Completeness: <strong class="t-green">Good</strong></div>' +
+        '<div>Validation Status: <strong>Validated &gt;</strong></div></div></div>' +
+        '<div style="margin-top:6px;background:#f0fdf4;border:1px solid #bbf7d0;color:#166534;border-radius:4px;padding:4px 7px;font-size:9px;">High confidence in current position.</div></div>' +
+    '</div>';
+}
+
+function viewPcv1B() {
+  var kpis = [
+    ["OVERALL PROGRESS", "(Actual vs Plan)", "68%", "Planned: 78%", "t-blue"],
+    ["SCHEDULE VARIANCE", "(Time)", "+12.5 days", "Behind Plan", "t-red"],
+    ["COST VARIANCE", "(Current)", "R 2.45 M", "Over Budget", "t-red"],
+    ["OUTPUT ACHIEVED", "(Actual vs Plan)", "82%", "Actual: 82 / Plan: 100", "t-green"],
+    ["KEY CONSTRAINT", "(Primary)", "Drilling Productivity", "Likelihood: 78%", "t-red"],
+    ["RISK EXPOSURE", "(Current)", "High", "Score: 0.74", "t-red"],
+    ["DATA CONFIDENCE", "(Current)", "83%", "High Confidence", "t-green"]
+  ].map(function (item) {
+    return '<div class="kpi-box"><div><div class="kpi-hdr">' + item[0] + '</div><div class="kpi-sub">' + item[1] + '</div></div>' +
+      '<div class="kpi-val ' + item[4] + '" style="font-size:15px;">' + item[2] + '</div><div class="kpi-note">' + item[3] + '</div></div>';
+  }).join("");
+
+  var actRows = [
+    ["Diamond Drilling", "75%", "58%", "-17%", "Slow drilling rates"],
+    ["Core Logging", "78%", "74%", "-4%", "Slight behind"],
+    ["Sampling", "70%", "65%", "-5%", "Dependencies"],
+    ["Lab Analysis", "60%", "55%", "-5%", "Lab backlog"],
+    ["Data Interpretation", "50%", "44%", "-6%", "Waiting on assays"],
+    ["<strong>Overall Project</strong>", "<strong>78%</strong>", "<strong>68%</strong>", "<strong class=\"t-red\">-10%</strong>", "<strong>Behind Plan</strong>"]
+  ].map(function (r) {
+    return '<tr><td>' + r[0] + '</td><td class="r-align">' + r[1] + '</td><td class="r-align">' + r[2] + '</td><td class="r-align t-red">' + r[3] + '</td><td>' + r[4] + '</td></tr>';
+  }).join("");
+
+  var consRows = [
+    ["1", "Drilling Productivity", "0.78", "78%", "dot-r"],
+    ["2", "Core Recovery Delays", "0.54", "62%", "dot-r"],
+    ["3", "Equipment Availability", "0.41", "45%", "dot-a"],
+    ["4", "Lab Turnaround Time", "0.32", "38%", "dot-a"],
+    ["5", "Water Ingress Management", "0.21", "25%", "dot-g"]
+  ].map(function (r) {
+    return '<tr><td>' + r[0] + '</td><td>' + r[1] + '</td><td class="r-align"><strong>' + r[2] + '</strong></td><td class="r-align">' + r[3] + '</td><td class="r-align"><span class="dot ' + r[4] + '"></span></td></tr>';
+  }).join("");
+
+  var prog = '<svg viewBox="0 0 320 112" style="width:100%;height:106px;display:block;">' +
+    '<line x1="26" y1="16" x2="305" y2="16" stroke="#e2e8f0"/>' +
+    '<line x1="26" y1="48" x2="305" y2="48" stroke="#e2e8f0"/>' +
+    '<line x1="26" y1="80" x2="305" y2="80" stroke="#e2e8f0"/>' +
+    '<polyline fill="none" stroke="#1d4ed8" stroke-dasharray="4 3" stroke-width="2" points="30,84 95,62 160,42 225,25 300,16"/>' +
+    '<polyline fill="none" stroke="#1d4ed8" stroke-width="2.2" points="30,86 95,68 160,52 215,41"/>' +
+    '<polyline fill="none" stroke="#dc2626" stroke-width="1.8" points="215,41 255,34 300,26"/>' +
+    '<text x="30" y="102" font-size="8" fill="#475569">01 Jul</text>' +
+    '<text x="115" y="102" font-size="8" fill="#475569">31 Jul</text>' +
+    '<text x="200" y="102" font-size="8" fill="#475569">24 Aug</text>' +
+    '<text x="278" y="102" font-size="8" fill="#475569">30 Nov</text>' +
+        '</svg>';
+
+  return '<div class="row-7">' + kpis + '</div>' +
+    '<div class="cols-3">' +
+      '<div class="panel"><div class="panel-title">Current Progress vs Plan (Physical)</div>' +
+        '<div style="font-size:8.5px;color:#475569;margin-bottom:3px;">-- Planned &nbsp; <span class="t-blue"><strong>&#8212; Actual</strong></span> &nbsp; <span class="t-red">&#8594; Variance</span></div>' +
+        prog +
+        '<div style="text-align:right;font-size:11px;font-weight:900;color:#1d4ed8;">68%</div></div>' +
+      '<div class="panel"><div class="panel-title">Current Constraint Summary (Top 5)</div>' +
+        '<table><thead><tr><th>Rank</th><th>Constraint</th><th class="r-align">Impact</th><th class="r-align">Like</th><th></th></tr></thead><tbody>' + consRows + '</tbody></table></div>' +
+      '<div class="panel"><div class="panel-title">Cost Position (Current)</div>' +
+        '<div style="display:flex;align-items:center;gap:10px;">' +
+        drawRing("R18.00 M", "Total Budget", "#1d4ed8") +
+        '<div style="flex:1;font-size:9.5px;line-height:1.65;">' +
+        '<div><span class="t-red">&#9679;</span> Actual Spent: <strong>R12.85 M (71%)</strong></div>' +
+        '<div><span class="t-blue">&#9679;</span> Committed: <strong>R2.70 M (15%)</strong></div>' +
+        '<div><span class="t-green">&#9679;</span> Remaining: <strong>R2.45 M (14%)</strong></div></div></div></div>' +
+    '</div>' +
+    '<div class="cols-3">' +
+      '<div class="panel"><div class="panel-title">Current Performance Detail (Key Activities)</div>' +
+        '<table><thead><tr><th>Activity / Work Package</th><th class="r-align">Plan</th><th class="r-align">Act</th><th class="r-align">Var</th><th>Comment</th></tr></thead><tbody>' + actRows + '</tbody></table></div>' +
+      '<div class="panel"><div class="panel-title">Current Time &amp; Cost Impact</div>' +
+        '<div style="font-size:10px;line-height:1.6;">' +
+        '<div>Total Delay (Time): <strong class="t-red">+12.5 days</strong></div>' +
+        '<div>Critical Path Impact: <strong class="t-red">+9.0 days</strong></div>' +
+        '<div>Non-Critical Impact: <strong class="t-amber">+3.5 days</strong></div>' +
+        '<div style="margin-top:6px;padding-top:6px;border-top:1px solid #e2e8f0;">' +
+        'Effective Daily Output: <strong class="t-green">82 m/day</strong> Actual vs <strong>100 m/day</strong> Planned</div>' +
+        '<div style="margin-top:6px;padding-top:6px;border-top:1px solid #e2e8f0;">' +
+        'Direct Cost Impact: <strong>R 1.65 M</strong> &nbsp;|&nbsp; Output: <strong>R 0.60 M</strong> &nbsp;|&nbsp; Time: <strong>R 0.20 M</strong><br />' +
+        'Total Current Impact: <strong class="t-red">R 2.45 M</strong></div></div></div>' +
+      '<div class="panel"><div class="panel-title">Current Risk Position</div>' +
+        drawArc("0.74", "High", "#dc2626") +
+        '<div style="text-align:center;margin-top:4px;"><span class="badge b-hi">Risk Classification: High Exposure</span></div></div>' +
+    '</div>' +
+    '<div class="cols-4">' +
+      '<div class="panel"><div class="panel-title">Evidence Sources (Current)</div>' +
+        '<div style="font-size:9.5px;line-height:1.55;"><div>&#10003; Daily Production Reports</div><div>&#10003; Drilling Records</div><div>&#10003; Core Logs</div><div>&#10003; Lab Turnaround Data</div><div>&#10003; Equipment Logs</div></div></div>' +
+      '<div class="panel"><div class="panel-title">Data Quality (Current)</div>' +
+            '<div style="font-size:9.5px;line-height:1.6;"><div>Completeness: <strong>92%</strong></div><div>Accuracy: <strong>88%</strong></div><div>Timeliness: <strong>81%</strong></div><div>Consistency: <strong>84%</strong></div></div></div>' +
+      '<div class="panel"><div class="panel-title">Key Observation (Current Reality)</div>' +
+        '<div style="font-size:9.5px;line-height:1.55;"><div>&#9679; Project is 10% behind plan.</div><div>&#9679; Primary constraint is drilling productivity.</div><div>&#9679; Cost overrun of R2.45M driven by delays.</div><div>&#9679; Risk exposure is HIGH.</div></div></div>' +
+      '<div class="panel"><div class="panel-title">Immediate Focus &amp; Decision Support</div>' +
+        '<div style="font-size:9.5px;line-height:1.55;"><div>&#10003; Address drilling productivity.</div><div>&#10003; Reduce core recovery losses.</div><div>&#10003; Improve equipment availability.</div><div style="margin-top:6px;font-weight:700;color:#1e3a8a;">Proceed to PCV.2 - Forecast &rarr;</div></div></div>' +
+    '</div>';
+}
+
+function viewPcv2A() {
+  var kpis = [
+    ["FORECAST ADVANCE RATE", "(m/day)", "78.5", "&#9660; 6.0 vs. planned 83.3", "t-blue"],
+    ["FORECAST COMPLETION DATE", "", "12 Dec 2026", "+12 days vs. planned 30 Nov 2026", "t-blue"],
+    ["FORECAST TOTAL COST", "", "R21.8m", "+R3.8m vs. planned R18.0m", "t-blue"],
+    ["FORECAST SAMPLES", "", "1,120", "-130 vs. planned 1,250", "t-blue"],
+    ["FORECAST LAB TURNAROUND", "", "10 days", "&#9650; 3 days vs. planned 7 days", "t-blue"]
+  ].map(function (item) {
+    return '<div class="kpi-box"><div><div class="kpi-hdr">' + item[0] + '</div><div class="kpi-sub">' + item[1] + '</div></div>' +
+      '<div class="kpi-val ' + item[4] + '" style="font-size:16px;">' + item[2] + '</div><div class="kpi-note">' + item[3] + '</div></div>';
+  }).join("");
+
+  var rows = [
+    ["Advance (m/day)", "83.3", "78.5", "-6.0"],
+    ["Metres Drilled (m)", "4,166", "3,925", "-241"],
+    ["Schedule (days)", "50", "62", "+12"],
+    ["Cost (R'000)", "7,200", "10,980", "+3,780"],
+    ["Samples (No.)", "520", "1,120", "-130"],
+    ["Lab Turnaround (days)", "7", "10", "+3"]
+  ].map(function (r) {
+    return '<tr><td>' + r[0] + '</td><td class="r-align">' + r[1] + '</td><td class="r-align">' + r[2] + '</td><td class="r-align t-red"><strong>' + r[3] + '</strong></td></tr>';
+  }).join("");
+
+  var line = '<svg viewBox="0 0 340 125" style="width:100%;height:120px;display:block;">' +
+    '<line x1="30" y1="16" x2="310" y2="16" stroke="#e2e8f0"/>' +
+    '<line x1="30" y1="52" x2="310" y2="52" stroke="#e2e8f0"/>' +
+    '<line x1="30" y1="88" x2="310" y2="88" stroke="#e2e8f0"/>' +
+    '<polyline fill="none" stroke="#1d4ed8" stroke-dasharray="4 3" stroke-width="2" points="35,28 100,32 170,35 240,38 305,40"/>' +
+    '<polyline fill="none" stroke="#1d4ed8" stroke-width="2.2" points="35,45 100,48 170,50 240,52 305,54"/>' +
+    '<polyline fill="none" stroke="#16a34a" stroke-width="2.2" points="35,84 100,78 170,73 240,68 305,64"/>' +
+    '<text x="35" y="112" font-size="8" fill="#475569">Today</text>' +
+    '<text x="100" y="112" font-size="8" fill="#475569">7 days</text>' +
+    '<text x="170" y="112" font-size="8" fill="#475569">14 days</text>' +
+    '<text x="240" y="112" font-size="8" fill="#475569">21 days</text>' +
+    '<text x="290" y="112" font-size="8" fill="#475569">28 days</text>' +
+    '</svg>';
+
+  var bars = '<svg viewBox="0 0 340 118" style="width:100%;height:115px;display:block;">' +
+        '<rect x="42" y="28" width="20" height="62" fill="#3b82f6"/>' +
+    '<rect x="64" y="34" width="20" height="56" fill="#1d4ed8"/>' +
+    '<text x="52" y="24" font-size="8" fill="#1e293b">800</text>' +
+    '<text x="74" y="30" font-size="8" fill="#1e293b">745</text>' +
+    '<text x="48" y="104" font-size="8" fill="#475569">Drilling (m)</text>' +
+    '<rect x="122" y="48" width="20" height="42" fill="#3b82f6"/>' +
+    '<rect x="144" y="56" width="20" height="34" fill="#1d4ed8"/>' +
+    '<text x="132" y="44" font-size="8" fill="#1e293b">520</text>' +
+    '<text x="154" y="52" font-size="8" fill="#1e293b">420</text>' +
+    '<text x="126" y="104" font-size="8" fill="#475569">Sampling</text>' +
+    '<rect x="202" y="80" width="20" height="10" fill="#3b82f6"/>' +
+    '<rect x="224" y="75" width="20" height="15" fill="#1d4ed8"/>' +
+    '<text x="206" y="76" font-size="8" fill="#1e293b">7</text>' +
+    '<text x="228" y="71" font-size="8" fill="#1e293b">10</text>' +
+    '<text x="204" y="104" font-size="8" fill="#475569">Lab (days)</text>' +
+    '<rect x="275" y="42" width="20" height="48" fill="#3b82f6"/>' +
+    '<rect x="297" y="22" width="20" height="68" fill="#1d4ed8"/>' +
+    '<text x="274" y="38" font-size="8" fill="#1e293b">7,200</text>' +
+    '<text x="296" y="18" font-size="8" fill="#1e293b">10,980</text>' +
+    '<text x="278" y="104" font-size="8" fill="#475569">Cost (R\'000)</text>' +
+    '</svg>';
+
+  return '<div class="row-5">' + kpis + '</div>' +
+    '<div class="cols-3">' +
+      '<div class="panel"><div class="panel-title">Forecast vs. Plan - Key Metrics</div>' +
+        '<div style="font-size:8.5px;color:#475569;margin-bottom:4px;">&#8212; Planned Advance &nbsp; &#8212; Forecast Advance &nbsp; <span class="t-green">&#8212; Forecast Cost/day</span></div>' +
+        line + '</div>' +
+      '<div class="panel"><div class="panel-title">Forecast Comparison</div>' +
+        '<table><thead><tr><th>Metric</th><th class="r-align">Planned</th><th class="r-align">Forecast</th><th class="r-align">Variance</th></tr></thead><tbody>' + rows + '</tbody></table></div>' +
+      '<div class="panel"><div class="panel-title">Key Forecast Insights</div>' +
+        '<div style="font-size:10px;line-height:1.55;">' +
+        '<div>&#8593; Advance rate expected to drop by <strong>6.0 m/day</strong> due to increased ground variability.</div>' +
+        '<div>&#8593; Total project cost forecast to increase by <strong>R3.8m (21%)</strong>.</div>' +
+        '<div>&#8593; Completion delayed by <strong>12 days</strong>.</div>' +
+        '<div>&#9888; Sample volume below target (-130).</div>' +
+        '<div>&#9432; Lab turnaround expected to increase by <strong>3 days</strong>.</div></div></div>' +
+    '</div>' +
+    '<div class="cols-3">' +
+      '<div class="panel"><div class="panel-title">Forecast by Activity</div>' + bars + '</div>' +
+      '<div class="panel"><div class="panel-title">Main Factors Driving Forecast</div>' +
+        '<table><tbody>' +
+        '<tr><td><strong>Ground conditions</strong><br /><span style="color:#64748b;">More variable than expected</span></td><td class="r-align"><span class="badge b-hi">High</span></td></tr>' +
+        '<tr><td><strong>Equipment downtime</strong><br /><span style="color:#64748b;">Increased maintenance events</span></td><td class="r-align"><span class="badge b-md">Medium</span></td></tr>' +
+            '<tr><td><strong>Lab delays</strong><br /><span style="color:#64748b;">Higher than planned turnaround</span></td><td class="r-align"><span class="badge b-md">Medium</span></td></tr>' +
+        '<tr><td><strong>Weather / site access</strong><br /><span style="color:#64748b;">Minor disruptions (forecast)</span></td><td class="r-align"><span class="badge b-lo">Low</span></td></tr>' +
+        '</tbody></table></div>' +
+      '<div class="panel"><div class="panel-title">Recommended Actions</div>' +
+        '<div style="font-size:10px;line-height:1.6;">' +
+        '<div><strong>1.</strong> Review and adjust drilling plan to recover lost metres.</div>' +
+        '<div><strong>2.</strong> Secure additional lab capacity to reduce turnaround time.</div>' +
+        '<div><strong>3.</strong> Monitor ground conditions closely - prepare contingency plan.</div>' +
+        '<div><strong>4.</strong> Reassess budget and update stakeholders.</div></div></div>' +
+    '</div>';
+}
+
+function viewPcv2B() {
+  var kpis = [
+    ["FORECAST ADVANCE", "(m/day)", "74.8", "&#9660; 10.2% vs. planned 83.3", "t-blue"],
+    ["FORECAST COMPLETION", "(days)", "134", "&#9650; 12.5% vs. planned 120", "t-blue"],
+    ["FORECAST TOTAL COST", "(R'm)", "20.4", "&#9650; 13.3% vs. planned 18.0", "t-blue"],
+    ["FORECAST SAMPLES", "(30 days)", "420", "&#9660; 15.2% vs. planned 495", "t-blue"]
+  ].map(function (item) {
+    return '<div class="kpi-box"><div><div class="kpi-hdr">' + item[0] + '</div><div class="kpi-sub">' + item[1] + '</div></div>' +
+      '<div class="kpi-val ' + item[4] + '">' + item[2] + '</div><div class="kpi-note">' + item[3] + '</div></div>';
+  }).join("");
+
+  var wpRows = [
+    ["WP-01 - Main Drift", "85.0", "73.2", "13.9%", "5.2"],
+    ["WP-02 - Raise Line", "78.0", "65.5", "16.1%", "4.8"],
+    ["WP-03 - Cross Cut", "82.0", "70.4", "14.1%", "4.7"],
+    ["WP-04 - Development", "80.0", "68.9", "13.9%", "5.7"],
+    ["<strong>Total / Average</strong>", "<strong>83.3</strong>", "<strong>74.8</strong>", "<strong class=\"t-red\">10.2%</strong>", "<strong>20.4</strong>"]
+  ].map(function (r) {
+    return '<tr><td>' + r[0] + '</td><td class="r-align">' + r[1] + '</td><td class="r-align">' + r[2] + '</td><td class="r-align t-red">' + r[3] + '</td><td class="r-align">' + r[4] + '</td></tr>';
+  }).join("");
+
+  var bar30 = '<svg viewBox="0 0 340 112" style="width:100%;height:106px;display:block;">' +
+    '<line x1="25" y1="20" x2="315" y2="20" stroke="#1d4ed8" stroke-dasharray="4 3" stroke-width="1.5"/>' +
+    '<rect x="35" y="42" width="12" height="52" fill="#16a34a"/><rect x="49" y="54" width="12" height="40" fill="#eab308"/>' +
+    '<rect x="75" y="44" width="12" height="50" fill="#16a34a"/><rect x="89" y="56" width="12" height="38" fill="#eab308"/>' +
+    '<rect x="115" y="43" width="12" height="51" fill="#16a34a"/><rect x="129" y="55" width="12" height="39" fill="#eab308"/>' +
+    '<rect x="155" y="45" width="12" height="49" fill="#16a34a"/><rect x="169" y="57" width="12" height="37" fill="#eab308"/>' +
+    '<rect x="195" y="44" width="12" height="50" fill="#16a34a"/><rect x="209" y="56" width="12" height="38" fill="#eab308"/>' +
+    '<rect x="235" y="43" width="12" height="51" fill="#16a34a"/><rect x="249" y="55" width="12" height="39" fill="#eab308"/>' +
+    '<rect x="275" y="44" width="12" height="50" fill="#16a34a"/><rect x="289" y="56" width="12" height="38" fill="#eab308"/>' +
+    '<text x="35" y="106" font-size="8" fill="#475569">18 Aug</text>' +
+        '<text x="115" y="106" font-size="8" fill="#475569">22 Aug</text>' +
+    '<text x="195" y="106" font-size="8" fill="#475569">26 Aug</text>' +
+    '<text x="275" y="106" font-size="8" fill="#475569">30 Aug</text>' +
+    '</svg>';
+
+  var trend30 = '<svg viewBox="0 0 320 112" style="width:100%;height:106px;display:block;">' +
+    '<polygon points="30,42 80,45 130,48 180,50 230,52 295,54 295,72 230,70 180,68 130,66 80,62 30,58" fill="#bfdbfe" opacity="0.55"/>' +
+    '<polyline fill="none" stroke="#1d4ed8" stroke-width="2" points="30,30 80,30 130,30 180,30 230,30 295,30"/>' +
+    '<polyline fill="none" stroke="#16a34a" stroke-width="2" points="30,50 80,53 130,57 180,59 230,61 295,63"/>' +
+    '<text x="30" y="106" font-size="8" fill="#475569">25 Aug</text>' +
+    '<text x="115" y="106" font-size="8" fill="#475569">5 Sep</text>' +
+    '<text x="200" y="106" font-size="8" fill="#475569">15 Sep</text>' +
+    '<text x="275" y="106" font-size="8" fill="#475569">25 Sep</text>' +
+    '</svg>';
+
+  return '<div class="cols-2">' +
+    '<div><div class="panel-title">Forecast Overview (Next 30 Days)</div><div class="row-4">' + kpis + '</div></div>' +
+    '<div class="panel"><div class="panel-title">Forecast Trend (Next 30 Days)</div>' +
+      '<div style="font-size:8.5px;color:#475569;margin-bottom:3px;"><span class="t-blue"><strong>&#8212; Planned</strong></span> &nbsp; <span class="t-green"><strong>&#8212; Forecast</strong></span> &nbsp; <span class="t-blue">&#9632; Confidence Range</span></div>' +
+      trend30 + '</div>' +
+    '</div>' +
+    '<div class="cols-2">' +
+      '<div class="panel"><div class="panel-title">Forecast vs Actual Performance</div>' +
+        '<div style="font-size:8.5px;color:#475569;margin-bottom:3px;"><span class="t-blue">&#9632; Planned</span> &nbsp; <span class="t-green">&#9632; Forecast</span> &nbsp; <span class="t-amber">&#9632; Actual</span></div>' +
+        bar30 + '</div>' +
+      '<div class="panel"><div class="panel-title">Key Forecast Indicators</div>' +
+        '<table><tbody>' +
+        '<tr><td>Risk of further deterioration</td><td class="r-align t-amber"><strong>Medium - High</strong></td></tr>' +
+        '<tr><td>Time to reach target</td><td class="r-align t-red"><strong>+14 days</strong></td></tr>' +
+        '<tr><td>Cost overrun (forecast)</td><td class="r-align t-red"><strong>+13.3%</strong></td></tr>' +
+        '<tr><td>Lab turnaround (forecast)</td><td class="r-align"><strong>9.5 days</strong></td></tr>' +
+        '<tr><td>Confidence level</td><td class="r-align t-green"><strong>72%</strong></td></tr>' +
+        '</tbody></table></div>' +
+    '</div>' +
+    '<div class="cols-2">' +
+      '<div class="panel"><div class="panel-title">Forecast by Work Package</div>' +
+        '<table><thead><tr><th>Work Package</th><th class="r-align">Planned (m/day)</th><th class="r-align">Forecast (m/day)</th><th class="r-align">Variance (%)</th><th class="r-align">Forecast Cost (R\'m)</th></tr></thead><tbody>' + wpRows + '</tbody></table></div>' +
+      '<div class="panel"><div class="panel-title">Forecast Confidence (72%) &amp; Insights</div>' +
+        '<div style="display:flex;align-items:center;gap:12px;">' +
+        drawRing("72%", "Confidence Level", "#16a34a") +
+        '<div style="flex:1;font-size:9.5px;line-height:1.55;">' +
+        '<div>&#9679; Advance rate is forecast to remain below plan due to ongoing instability in the upper benches.</div>' +
+            '<div>&#9679; Completion is likely to slip by 14 days if no intervention is made.</div>' +
+        '<div>&#9679; Costs are expected to increase by ~13% due to additional drilling and support.</div></div></div></div>' +
+    '</div>';
+}
+
+function viewPcv3() {
+  var scens = [
+    ["sc-best", "Best Case", "High Performance", "92.0", "28 Oct 2026", "18.8", "-4.4%", "35%"],
+    ["sc-base", "Base Case (Most Likely)", "Current Trend Continues", "74.0", "18 Nov 2026", "20.6", "+14.4%", "50%"],
+    ["sc-worst", "Worst Case", "Deterioration Occurs", "55.0", "12 Dec 2026", "23.7", "+31.7%", "15%"],
+    ["sc-stress", "Stress Case", "Severe Disruption", "40.0", "05 Jan 2027", "27.5", "+52.8%", "5%"]
+  ].map(function (s) {
+    return '<div class="panel"><div class="' + s[0] + '"><div>' + s[1] + '</div><div style="font-size:9px;font-weight:500;">' + s[2] + '</div></div>' +
+      '<div style="margin-top:7px;font-size:10px;line-height:1.55;">' +
+      '<div>Advance (m/day): <strong>' + s[3] + '</strong></div>' +
+      '<div>Completion: <strong>' + s[4] + '</strong></div>' +
+      '<div>Cost at Completion (R\'m): <strong>' + s[5] + '</strong> (<span class="t-red">' + s[6] + '</span>)</div>' +
+      '<div>Confidence: <strong>' + s[7] + '</strong></div></div></div>';
+  }).join("");
+
+  var expRows = [
+    ["Best Case", "Ground conditions variability", "30%", "8", "2.4"],
+    ["Base Case", "Drilling rate below plan", "60%", "14", "8.4"],
+    ["Worst Case", "Equipment breakdown", "50%", "18", "9.0"],
+    ["Stress Case", "Multiple risk events", "70%", "25", "17.5"]
+  ].map(function (r) {
+    return '<tr><td><strong>' + r[0] + '</strong></td><td>' + r[1] + '</td><td class="r-align">' + r[2] + '</td><td class="r-align">' + r[3] + '</td><td class="r-align"><strong>' + r[4] + '</strong></td></tr>';
+  }).join("");
+
+  var drvRows = [
+    ["Drilling Rate", "+18 days", "b-hi"],
+    ["Ground Conditions", "+14 days", "b-hi"],
+    ["Equipment Availability", "+10 days", "b-md"],
+    ["Lab Turnaround", "+6 days", "b-md"],
+    ["Support Crew Availability", "+4 days", "b-md"],
+    ["Weather", "-3 days", "b-lo"]
+  ].map(function (r) {
+    return '<tr><td>' + r[0] + '</td><td class="r-align"><strong>' + r[1] + '</strong></td><td><span class="badge ' + r[2] + '">' + r[1] + '</span></td></tr>';
+  }).join("");
+
+  return '<div class="row-4">' + scens + '</div>' +
+    '<div class="cols-3">' +
+      '<div class="panel"><div class="panel-title">Projected Progress - Advance (m/day)</div>' +
+        '<svg viewBox="0 0 320 120" style="width:100%;height:115px;display:block;">' +
+        '<line x1="25" y1="20" x2="305" y2="20" stroke="#e2e8f0"/>' +
+        '<line x1="25" y1="55" x2="305" y2="55" stroke="#e2e8f0"/>' +
+        '<line x1="25" y1="90" x2="305" y2="90" stroke="#e2e8f0"/>' +
+        '<polyline fill="none" stroke="#15803d" stroke-width="2" points="30,36 90,34 150,33 210,32 270,31 300,30"/>' +
+        '<polyline fill="none" stroke="#1d4ed8" stroke-width="2" points="30,48 90,50 150,51 210,52 270,53 300,54"/>' +
+        '<polyline fill="none" stroke="#ea580c" stroke-width="2" points="30,62 90,65 150,67 210,69 270,71 300,72"/>' +
+        '<polyline fill="none" stroke="#7e22ce" stroke-width="2" points="30,76 90,80 150,83 210,85 270,87 300,88"/>' +
+        '<text x="30" y="108" font-size="8" fill="#475569">24 Aug</text>' +
+        '<text x="115" y="108" font-size="8" fill="#475569">7 Sep</text>' +
+        '<text x="200" y="108" font-size="8" fill="#475569">21 Sep</text>' +
+            '<text x="275" y="108" font-size="8" fill="#475569">19 Oct</text>' +
+        '</svg></div>' +
+      '<div class="panel"><div class="panel-title">Completion Date Projection</div>' +
+        '<table><thead><tr><th>Scenario</th><th>Completion Date</th><th class="r-align">Variance (days)</th></tr></thead><tbody>' +
+        '<tr><td><span class="t-green">&#9679;</span> Best Case</td><td>28 Oct 2026</td><td class="r-align t-green"><strong>-21</strong></td></tr>' +
+        '<tr><td><span class="t-blue">&#9679;</span> Base Case</td><td>18 Nov 2026</td><td class="r-align"><strong>+0</strong></td></tr>' +
+        '<tr><td><span class="t-amber">&#9679;</span> Worst Case</td><td>12 Dec 2026</td><td class="r-align t-red"><strong>+24</strong></td></tr>' +
+        '<tr><td><span style="color:#7e22ce;">&#9679;</span> Stress Case</td><td>05 Jan 2027</td><td class="r-align t-red"><strong>+48</strong></td></tr>' +
+        '</tbody></table><div style="margin-top:6px;font-size:9px;color:#64748b;">Baseline Plan Completion: 18 Nov 2026</div></div>' +
+      '<div class="panel"><div class="panel-title">Key Sensitivity Drivers</div>' +
+        '<table><thead><tr><th>Driver</th><th class="r-align">Impact</th><th>Status</th></tr></thead><tbody>' + drvRows + '</tbody></table></div>' +
+    '</div>' +
+    '<div class="cols-3">' +
+      '<div class="panel"><div class="panel-title">Risk Exposure by Scenario</div>' +
+        '<table><thead><tr><th>Scenario</th><th>Top Risk Exposure</th><th class="r-align">Prob</th><th class="r-align">Days</th><th class="r-align">Exp</th></tr></thead><tbody>' + expRows + '</tbody></table></div>' +
+      '<div class="panel"><div class="panel-title">Value at Risk (VaR) - Cost Overrun</div>' +
+        '<div style="display:flex;align-items:center;gap:10px;">' +
+        drawRing("80%", "Confidence", "#7e22ce") +
+        '<div style="flex:1;font-size:9.5px;line-height:1.6;">' +
+        '<div>VaR (80% Confidence): <strong class="t-red">R24.1 m</strong></div>' +
+        '<div>Expected Cost (Mean): <strong>R21.6 m</strong></div>' +
+        '<div>Budget: <strong>R20.0 m</strong></div></div></div></div>' +
+      '<div class="panel"><div class="panel-title">Scenario Insights</div>' +
+        '<div style="font-size:10px;line-height:1.55;">' +
+        '<div>&#9679; There is a 50% chance the project will finish between <strong>18 Nov 2026</strong> and <strong>12 Dec 2026</strong> at a cost between <strong>R20.6m</strong> and <strong>R23.7m</strong>.</div>' +
+        '<div>&#9679; Main threats to completion are drilling rate and ground conditions.</div>' +
+        '<div>&#9679; Focus areas: Improve drilling rate and reduce ground condition uncertainty.</div></div></div>' +
+    '</div>';
+}
+
+function viewPcv4() {
+  var kpis = [
+    ["INTERVENTION COST (IC)", "(R'm)", "3.20", "Estimated cost to implement recommended intervention", "t-green"],
+    ["AVOIDED CONSEQUENCE (AC)", "(R'm)", "23.70", "Expected cost we will avoid by taking action", "t-red"],
+    ["NET INTERVENTION VALUE (NIV)", "(R'm)", "20.50", "NIV = AC - IC", "t-blue"],
+    ["NIV RATIO", "(Value Multiple)", "7.41x", "NIV Ratio = AC / IC", "t-blue"],
+    ["CONFIDENCE LEVEL", "(%)", "72%", "Confidence in NIV estimate", "t-green"]
+  ].map(function (item) {
+    return '<div class="kpi-box"><div><div class="kpi-hdr">' + item[0] + '</div><div class="kpi-sub">' + item[1] + '</div></div>' +
+            '<div class="kpi-val ' + item[4] + '">' + item[2] + '</div><div class="kpi-note">' + item[3] + '</div></div>';
+  }).join("");
+
+  var sens = '<svg viewBox="0 0 280 128" style="width:100%;height:122px;display:block;">' +
+    '<line x1="28" y1="16" x2="265" y2="16" stroke="#e2e8f0"/>' +
+    '<line x1="28" y1="48" x2="265" y2="48" stroke="#e2e8f0"/>' +
+    '<line x1="28" y1="80" x2="265" y2="80" stroke="#cbd5e1"/>' +
+    '<line x1="28" y1="80" x2="265" y2="80" stroke="#64748b" stroke-dasharray="4 3"/>' +
+    '<polyline fill="none" stroke="#1d4ed8" stroke-width="2.2" points="35,92 85,78 135,58 185,36 245,20"/>' +
+    '<circle cx="35" cy="92" r="3" fill="#1d4ed8"/><text x="28" y="88" font-size="8" fill="#1e293b">-3.1</text>' +
+    '<circle cx="85" cy="78" r="3" fill="#1d4ed8"/><text x="78" y="73" font-size="8" fill="#1e293b">3.8</text>' +
+    '<circle cx="135" cy="58" r="3" fill="#1d4ed8"/><text x="128" y="53" font-size="8" fill="#1e293b">10.7</text>' +
+    '<circle cx="185" cy="36" r="3" fill="#1d4ed8"/><text x="178" y="31" font-size="8" fill="#1e293b">17.6</text>' +
+    '<circle cx="245" cy="20" r="3" fill="#1d4ed8"/><text x="236" y="15" font-size="8" fill="#1e293b">24.5</text>' +
+    '<text x="30" y="106" font-size="8" fill="#475569">20%</text>' +
+    '<text x="82" y="106" font-size="8" fill="#475569">40%</text>' +
+    '<text x="134" y="106" font-size="8" fill="#475569">60%</text>' +
+    '<text x="186" y="106" font-size="8" fill="#475569">80%</text>' +
+    '<text x="236" y="106" font-size="8" fill="#475569">100%</text>' +
+    '<text x="90" y="120" font-size="8.5" font-weight="700" fill="#334155">Confidence Level (%)</text>' +
+    '</svg>';
+
+  return '<div class="row-5">' + kpis + '</div>' +
+    '<div class="cols-3" style="grid-template-columns: 0.85fr 1.45fr 1.15fr 0.95fr;">' +
+      '<div class="panel"><div class="panel-title">Formulas</div>' +
+        '<div style="font-size:10px;line-height:1.75;">' +
+        '<div><strong>NIV = AC - IC</strong></div>' +
+        '<div><strong>NIV Ratio = AC / IC</strong></div>' +
+        '<div><strong>Expected NIV = (AC x Confidence) - IC</strong></div>' +
+        '<div><strong>Expected NIV Ratio = Expected NIV / IC</strong></div></div></div>' +
+      '<div class="panel"><div class="panel-title">Intervention Components</div>' +
+        '<table><thead><tr><th>Component</th><th>Description</th><th class="r-align">Value (R\'m)</th></tr></thead><tbody>' +
+        '<tr><td colspan="3" style="background:#f1f5f9;font-weight:800;font-size:9px;">INTERVENTION COST (IC)</td></tr>' +
+        '<tr><td>Direct Implementation Cost</td><td>Cost of equipment / materials</td><td class="r-align">2.10</td></tr>' +
+        '<tr><td>Execution &amp; Support</td><td>Labour, mobilisation, support</td><td class="r-align">0.70</td></tr>' +
+        '<tr><td>Contingency (15%)</td><td>Uncertainty allowance</td><td class="r-align">0.40</td></tr>' +
+        '<tr><td><strong>TOTAL IC</strong></td><td></td><td class="r-align t-green"><strong>3.20</strong></td></tr>' +
+        '<tr><td colspan="3" style="background:#f1f5f9;font-weight:800;font-size:9px;">AVOIDED CONSEQUENCES (AC)</td></tr>' +
+        '<tr><td>Schedule Delay Cost</td><td>Avoided delay impact</td><td class="r-align">9.80</td></tr>' +
+        '<tr><td>Additional Drilling Cost</td><td>Avoided re-drilling / support</td><td class="r-align">6.50</td></tr>' +
+        '<tr><td>Equipment Downtime Cost</td><td>Avoided downtime impact</td><td class="r-align">4.40</td></tr>' +
+            '<tr><td>Other Indirect Costs</td><td>Other cost impacts avoided</td><td class="r-align">3.00</td></tr>' +
+        '<tr><td><strong>TOTAL AC</strong></td><td></td><td class="r-align t-red"><strong>23.70</strong></td></tr>' +
+        '</tbody></table></div>' +
+      '<div class="panel"><div class="panel-title">NIV Sensitivity (R\'m)</div>' +
+        '<div style="font-size:8.5px;color:#475569;margin-bottom:3px;"><span class="t-blue"><strong>&#8212; NIV (R\'m)</strong></span> &nbsp; -- Breakeven (NIV = 0)</div>' +
+        sens +
+        '<div style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:4px;padding:5px 7px;font-size:9px;color:#1e3a8a;margin-top:4px;">' +
+        'NIV remains positive above 24% confidence.<br />Current confidence of 72% provides a strong positive value.</div></div>' +
+      '<div class="panel"><div class="panel-title">Intervention Decision</div>' +
+        '<div style="text-align:center;padding:4px 0 8px;">' +
+        '<div style="font-size:16px;font-weight:900;color:#16a34a;">INTERVENE</div>' +
+        '<div style="font-size:9.5px;font-weight:700;color:#15803d;">High Value Opportunity</div>' +
+        '<div style="font-size:9px;color:#475569;">Strong business case to act now.</div></div>' +
+        '<table><tbody>' +
+        '<tr><td>NIV (R\'m)</td><td class="r-align"><strong>20.50</strong></td></tr>' +
+        '<tr><td>NIV Ratio</td><td class="r-align"><strong>7.41x</strong></td></tr>' +
+        '<tr><td>Confidence</td><td class="r-align"><strong>72%</strong></td></tr>' +
+        '<tr><td>Decision Threshold</td><td class="r-align"><strong>1.50x</strong></td></tr>' +
+        '</tbody></table>' +
+        '<div style="margin-top:6px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:4px;padding:5px;font-size:9px;">' +
+        '<strong>Decision Rule:</strong><br />Intervene if NIV Ratio &ge; 1.5x and Confidence &ge; 50%.</div></div>' +
+    '</div>' +
+    '<div class="cols-4">' +
+      '<div class="panel"><div class="panel-title">Recommended Intervention</div>' +
+        '<div style="font-size:9.5px;line-height:1.55;">' +
+        '<div>Intervention ID: <strong>INT-EXPL-001</strong></div>' +
+        '<div>Type: <strong>Ground Condition Management</strong></div>' +
+        '<div>Action: <strong>Implement targeted ground support &amp; drilling optimisation</strong></div>' +
+        '<div>Owner: <strong>Geotechnical Team</strong></div>' +
+        '<div>Planned Start: <strong>25 Aug 2026</strong></div>' +
+        '<div>Duration: <strong>10 days</strong></div>' +
+        '<div>Status: <span class="badge b-lo">Recommended</span></div>' +
+        '<div style="margin-top:6px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:4px;padding:4px 6px;font-size:8.8px;color:#334155;">' +
+        'This intervention delivers a high positive value and should be implemented as soon as possible.</div></div></div>' +
+      '<div class="panel"><div class="panel-title">Expected (Probability-Weighted) Value</div>' +
+        '<table><tbody>' +
+        '<tr><td>Avoided Consequence (AC)</td><td class="r-align"><strong>R23.70 m</strong></td></tr>' +
+        '<tr><td>Confidence</td><td class="r-align"><strong>72%</strong></td></tr>' +
+        '<tr><td>Probability-Weighted AC</td><td class="r-align"><strong>R17.06 m</strong></td></tr>' +
+        '<tr><td>Intervention Cost (IC)</td><td class="r-align"><strong>R3.20 m</strong></td></tr>' +
+            '<tr><td><strong>EXPECTED NIV</strong></td><td class="r-align t-blue"><strong>R13.86 m</strong></td></tr>' +
+        '<tr><td><strong>EXPECTED NIV RATIO</strong></td><td class="r-align t-blue"><strong>5.33x</strong></td></tr>' +
+        '</tbody></table></div>' +
+      '<div class="panel"><div class="panel-title">Key Assumptions</div>' +
+        '<div style="font-size:9.5px;line-height:1.6;">' +
+        '<div>&#9679; Ground conditions remain similar.</div>' +
+        '<div>&#9679; Equipment availability as planned.</div>' +
+        '<div>&#9679; No major scope changes.</div>' +
+        '<div>&#9679; Lab turnaround within 7 days.</div>' +
+        '<div>&#9679; Productivity improvement is achievable.</div></div></div>' +
+      '<div class="panel"><div class="panel-title">Key Risks to NIV</div>' +
+        '<table><thead><tr><th>Risk</th><th>Impact</th><th>Mitigation</th></tr></thead><tbody>' +
+        '<tr><td>Ground conditions worse than expected</td><td><span class="badge b-hi">High</span></td><td>Increase support</td></tr>' +
+        '<tr><td>Equipment breakdown</td><td><span class="badge b-md">Medium</span></td><td>Spare availability</td></tr>' +
+        '<tr><td>Lab delays</td><td><span class="badge b-md">Medium</span></td><td>Escalate with lab</td></tr>' +
+        '<tr><td>Lower productivity gain</td><td><span class="badge b-md">Medium</span></td><td>Monitor &amp; optimise</td></tr>' +
+        '<tr><td>Scope change</td><td><span class="badge b-lo">Low</span></td><td>Change control</td></tr>' +
+        '</tbody></table></div>' +
+    '</div>';
+}
+
+function openPcv(code) {
+  appState.pcv = code;
+  syncDual();
+
+  var tabs = ["PCV1", "PCV2", "PCV3", "PCV4"];
+  for (var i = 0; i < tabs.length; i++) {
+    var el = document.getElementById("tab_" + tabs[i]);
+    if (el) el.className = (tabs[i] === code) ? "pcv-tab active" : "pcv-tab";
+  }
+
+  var crumb = document.getElementById("hdrCrumb");
+  var title = document.getElementById("hdrTitle");
+  var sub = document.getElementById("hdrSub");
+  var hdrTime = document.getElementById("hdrTime");
+  var banner = document.getElementById("subBanner");
+  var ftr = document.getElementById("ftrNote");
+  var canvas = document.getElementById("canvas");
+
+  if (code === "PCV1") {
+    var v1 = appState.dual.PCV1;
+    crumb.textContent = "Analytics > W1 - Analytics Chain > PCV.1 - Current (View " + v1 + " of 2)";
+    title.textContent = (v1 === 2) ? "PCV.1 - CURRENT | Where We Are Now" : "PCV.1 - CURRENT";
+    sub.textContent = (v1 === 2)
+      ? "Live Position - Validated Current Reality (Based on Available Data)"
+      : "Where We Are Now - The Verified Current Position";
+    hdrTime.textContent = (v1 === 2) ? "As at: 12:45" : "As at: 08:30";
+    banner.textContent = "PCV.1 establishes the reality of the project right now using live, validated data. Use View 1 / View 2 to switch layouts.";
+    ftr.textContent = "PCV.1 is the foundation. All forecasts, projections and intervention value are built on this verified current position.";
+    canvas.innerHTML = (v1 === 2) ? viewPcv1B() : viewPcv1A();
+  } else if (code === "PCV2") {
+    var v2 = appState.dual.PCV2;
+    crumb.textContent = "Analytics > W1 - Analytics Chain > PCV.2 - Forecast (View " + v2 + " of 2)";
+    title.textContent = "PCV.2 - FORECAST";
+    sub.textContent = "What is Likely to Happen - Based on Current Trends and Validated Intelligence";
+    hdrTime.textContent = "As at: 08:30";
+    banner.textContent = (v2 === 2)
+          ? "PCV.2 uses current performance, trends and validated intelligence to forecast what is likely to happen if no further action is taken."
+      : "PCV.2 uses current trends, validated data and our analytical models to forecast what is likely to happen if current conditions continue.";
+    ftr.textContent = "PCV.2 Forecast | Turning data and trends into a clear view of what's likely - so we can act before it becomes a bigger problem.";
+    canvas.innerHTML = (v2 === 2) ? viewPcv2B() : viewPcv2A();
+  } else if (code === "PCV3") {
+    crumb.textContent = "Analytics > W1 - Analytics Chain > PCV.3 - Projection";
+    title.textContent = "PCV.3 - PROJECTION";
+    sub.textContent = "What Could Happen - Scenario Modelling and Risk Exposure";
+    hdrTime.textContent = "As at: 08:30";
+    banner.textContent = "PCV.3 projects possible futures and quantifies the potential time, cost and output impacts under different scenarios.";
+    ftr.textContent = "PCV.3 quantifies the range of possible futures so decisions can be made with eyes open.";
+    canvas.innerHTML = viewPcv3();
+  } else {
+    crumb.textContent = "Analytics > W1 - Analytics Chain > PCV.4 - Intervention Value";
+    title.textContent = "PCV.4 - INTERVENTION VALUE";
+    sub.textContent = "What Should We Do - The Value of Acting Now";
+    hdrTime.textContent = "As at: 08:30";
+    banner.textContent = "PCV.4 quantifies the value of taking action by comparing the cost of intervention against the expected cost of doing nothing.";
+    ftr.textContent = "PCV.4 converts insight into decision by quantifying the value of action. Use NIV and confidence to prioritise and commit resources.";
+    canvas.innerHTML = viewPcv4();
+  }
+}
+
+function stepPcv() {
+  var order = ["PCV1", "PCV2", "PCV3", "PCV4"];
+  var idx = order.indexOf(appState.pcv);
+  openPcv(order[(idx + 1) % order.length]);
+}
+
+openPcv("PCV4");
+</script>
+</body>
+</html>
+    
