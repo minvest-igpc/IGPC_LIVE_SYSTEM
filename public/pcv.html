@@ -1,40 +1,29 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>IGPC PCV</title>
-</head>
-<body>
-<p style="font-family:Segoe UI,Arial,sans-serif;padding:20px;color:#334155">Loading exact PCV.1–PCV.4 dashboard…</p>
+<html lang="en"><head><meta charset="UTF-8"/><title>IGPC PCV</title></head>
+<body><p style="font-family:sans-serif;padding:20px">Loading exact PCV dashboard…</p>
 <script>
-(async function () {
+(async function(){
   try {
-    var url = 'https://cdn.jsdelivr.net/gh/minvest-igpc/IGPC_LIVE_SYSTEM@247c3ee1bb3d734d5d027a31ece954d39e6b74d3/public/pcv.html';
-    var r = await fetch(url);
-    if (!r.ok) throw new Error('HTTP ' + r.status);
-    var html = await r.text();
-    document.open();
-    document.write(html);
-    document.close();
-    // After load, honour #PCV1-#PCV4 if present
-    setTimeout(function () {
+    var n = 9, b64 = '';
+    for (var i = 0; i < n; i++) {
+      var r = await fetch('/dash-parts/pcv/' + i + '.txt');
+      if (!r.ok) throw new Error('part ' + i + ' ' + r.status);
+      b64 += (await r.text()).trim();
+    }
+    var bin = atob(b64);
+    var bytes = new Uint8Array(bin.length);
+    for (var j = 0; j < bin.length; j++) bytes[j] = bin.charCodeAt(j);
+    var stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+    var html = await new Response(stream).text();
+    document.open(); document.write(html); document.close();
+    setTimeout(function(){
       try {
-        var h = (location.hash || '').replace('#', '').toUpperCase();
-        if ((h === 'PCV1' || h === 'PCV2' || h === 'PCV3' || h === 'PCV4') && typeof openPcv === 'function') {
-          openPcv(h);
-        }
-      } catch (e) {}
-    }, 50);
-  } catch (e) {
-    document.body.innerHTML =
-      '<div style="font-family:Segoe UI,Arial,sans-serif;padding:24px;color:#0f172a">' +
-      '<h1 style="font-size:18px">Could not load PCV dashboard</h1>' +
-      '<p style="color:#b91c1c">' + e + '</p>' +
-      '<p><a href="/analytics.html">← Back to Analytics</a> · <a href="/">Main Dashboard</a></p>' +
-      '</div>';
+        var h = (location.hash||'').replace('#','').toUpperCase();
+        if ((h==='PCV1'||h==='PCV2'||h==='PCV3'||h==='PCV4') && typeof openPcv==='function') openPcv(h);
+      } catch(e){}
+    }, 30);
+  } catch(e) {
+    document.body.innerHTML = '<p style="font-family:sans-serif;padding:20px;color:#b91c1c">Failed to load PCV: '+e+'</p><p><a href="/analytics.html">Back to Analytics</a></p>';
   }
 })();
-</script>
-</body>
-</html>
+</script></body></html>
