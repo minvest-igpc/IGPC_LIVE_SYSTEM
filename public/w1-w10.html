@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"/><title>IGPC W1–W10</title></head>
+<body><p style="font-family:sans-serif;padding:20px">Loading W1–W10 Analytics Suite…</p>
+<script>
+(async function(){
+  try {
+    var n = 16, b64 = '';
+    for (var i = 0; i < n; i++) {
+      var r = await fetch('/dash-parts/w1-w10/' + i + '.txt');
+      if (!r.ok) throw new Error('part ' + i + ' ' + r.status);
+      b64 += (await r.text()).trim();
+    }
+    var bin = atob(b64);
+    var bytes = new Uint8Array(bin.length);
+    for (var j = 0; j < bin.length; j++) bytes[j] = bin.charCodeAt(j);
+    var stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+    var html = await new Response(stream).text();
+    document.open(); document.write(html); document.close();
+  } catch(e) {
+    document.body.innerHTML = '<p style="font-family:sans-serif;padding:20px;color:#b91c1c">Failed: '+e+'</p><p><a href="/analytics.html">Back to Analytics</a></p>';
+  }
+})();
+</script></body></html>
